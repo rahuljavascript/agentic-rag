@@ -7,4 +7,5 @@ from graph.graph import app
 
 if __name__ == "__main__":
     print("Hello from advance RAG")
-    print(app.invoke(input={"question": "what is agent memory?"}))
+    output = app.invoke(input={"question": "what is agent memory?"})
+    print(output["generation"])
